@@ -1,0 +1,251 @@
+<html>
+    <head>
+        <title>
+            Racelia bags
+        </title>
+        <link rel="stylesheet" href="style.css" \>
+    <link
+     rel="icon" type="image\png" href="./sac-a-main.png"/>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    </head>
+    <body>
+      <!--
+Project: Racelia Bags Website inspired by H&M fr site web, the header precisely
+Student: Khadidja
+Description: This header uses Tailwind CSS to create
+a sticky navigation bar that remains visible while scrolling.
+-->
+
+        <header id="home" class="site-header">
+  
+  <nav class="top-nav">
+    <section class="welcome">
+      <h6>
+        Welcome to Racelia Bags ~ your destination for thoughtful and beautifully designed welcome bags
+      </h6>
+    </section>
+
+    <h3>MEMBER PRICE UP TO - 40%</h3>
+  </nav>
+<!-- Learned how to create and use a checkbox input -->
+
+  <hr class="line">
+
+  <input type="checkbox" id="menu-toggle">
+
+  <label for="menu-toggle" class="menu-icon">
+    <i class="fa-regular fa-plus"></i>
+  </label>
+
+  <label for="menu-toggle" class="overlay"></label>
+
+  <nav class="side-menu">
+    <label for="menu-toggle" class="close-btn">
+      <i class="fa-solid fa-xmark"></i>
+    </label>
+
+    <ul>
+      <li><a href="#product">WOMEN</a></li>
+      <li><a href="#product">MEN</a></li>
+      <li><a href="#product">BABY</a></li>
+      <li><a href="#home">RACELIA BAGS HOME</a></li>
+      <li><a href="#about">ABOUT US</a></li>
+      <li><a href="#contact">CONTACT US</a></li>
+    </ul>
+  </nav>
+
+</header>
+<br>
+<br>
+<!-- Added a more common navigation bar inspired by the H&M website layout -->
+
+<header class="header">
+  <!-- LEFT: logo -->
+  <div class="logo">
+    <img src="sac-a-main.png" alt="Logo">
+  </div>
+
+  <!-- CENTER: text menu -->
+  <nav class="menu">
+    <a href="#product">WOMEN</a>
+    <a href="#product">MEN</a>
+    <a href="#product">BABY</a>
+    <a href="#home">HOME</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+
+  <!-- RIGHT: icons -->
+  <div class="icons">
+    <a href="#" class="first-icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+    <a href="#"><i class="fa-regular fa-user"></i></a>
+    <a href="#"><i class="fa-regular fa-heart"></i></a>
+    <a href="#"><i class="fa-solid fa-bag-shopping"></i></a>
+  </div>
+</header>
+<!-- The video section is inspired by their visual style -->
+
+<video autoplay muted loop playsinline class="hero-video">
+  <source src="video_bag.mp4" type="video/mp4">
+</video>
+<!-- Buttons styled similarly to another site using Bootstrap -->
+
+<button type="button" class="btn btn-outline-dark">SEE ALL</button>
+<button type="button" class="btn btn-outline-dark">CHRISTMAS PROMOTION</button>
+<button type="button" class="btn btn-outline-dark">RACELIA SPECIAL GIFTS</button>
+<button type="button" class="btn btn-outline-dark">LOYALITY DISCOUNT</button>
+<!-- Image and button reused from previous checkpoint; same applies to About Us and Contact Us sections -->
+
+<section class="pic">
+  <div class="pic-img img1"></div>
+  <div class="pic-img img2"></div>
+
+  <!-- Center Button -->
+  <button class="pic-btn">Shop Now</button>
+</section>
+<br>
+<!-- Learned how to create a carousel with five products on two slides, with sliding functionality -->
+
+<section class="products" id="product">
+    <h2>NEW PRODUCTS</h2>
+     <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Indicators -->
+  <div class="carousel-indicators" id="carousel-button">
+    <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1"></button>
+  </div>
+  <!-- Carousel items -->
+  <div class="carousel-inner">
+
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="container">
+        <div class="row justify-content-center">
+
+          <!-- Card 1 -->
+          <div class="col-md-3 col-10">
+            <div class="card">
+              <img src="man_bag.jpg" class="card-img-top" alt="">
+              <div class="card-body text-center">
+                <h5 class="card-title">Bag Ravello ~ €29</h5>
+                <p class="card-text">A practical everyday men’s bag with a clean design. Lightweight, durable, and ideal for carrying personal essentials comfortably.</p>
+                <a href="#" class="btn btn-dark">Shop Now</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-3 col-10">
+            <div class="card">
+              <img src="woman_bag1.jpg" class="card-img-top" alt="">
+              <div class="card-body text-center">
+                <h5 class="card-title">Bag Ilaida ~ €35</h5>
+                <p class="card-text">A stylish women’s bag with a modern look and enough space for daily essentials. Suitable for both casual and semi-formal use.</p>
+                <a href="#" class="btn btn-dark">Shop Now</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-3 col-10">
+            <div class="card">
+              <img src="baby_bag.jpg" class="card-img-top" alt="">
+              <div class="card-body text-center">
+                <h5 class="card-title">Baby Care Diaper Bag ~ €40</h5>
+                <p class="card-text">A convenient baby bag with multiple compartments for diapers, bottles, clothes, and baby necessities.</p>
+                <a href="#" class="btn btn-dark">Shop Now</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="container">
+        <div class="row justify-content-center">
+
+          <!-- Card 4 -->
+          <div class="col-md-3 col-10">
+            <div class="card">
+              <img src="pc_bag.jpg" class="card-img-top" alt="">
+              <div class="card-body text-center">
+                <h5 class="card-title">Laptop Backpack for PC ~ €45</h5>
+                <p class="card-text">A functional backpack with padded protection for laptops up to 15.6”. Ideal for school, work, or daily commuting.</p>
+                <a href="#" class="btn btn-dark">Shop Now</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-md-3 col-10">
+            <div class="card">
+              <img src="woman_bag2.jpg" class="card-img-top" alt="">
+              <div class="card-body text-center">
+                <h5 class="card-title">Bag Serina ~ €32</h5>
+                <p class="card-text">An elegant and easy-to-carry women’s bag designed for everyday comfort and simple style.</p>
+                <a href="#" class="btn btn-dark">Shop Now</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+</section>
+<section class="row" id="about">
+      <img src="production.jpg" alt="Racelia Restaurant" class="col-6" style="width:350px;">
+      
+      <p class="col-6"><br><b class="fw-bold">About Us</b><br><br>Racelia Bags is a modern brand dedicated to creating stylish, durable, and functional bags for men, women, and children. Our collections are designed to meet everyday needs while reflecting elegance and practicality in every detail.<br>From handbags and backpacks to school bags and PC/laptop bags, Racelia combines quality materials with smart design to ensure comfort, durability, and timeless style. Each product is carefully crafted to adapt to daily life—whether for work, study, travel, or leisure.<br>At Racelia, we believe a bag is more than an accessory—it’s a companion. That’s why we focus on reliability, design, and affordability, offering products that suit all ages and lifestyles.
+</p>
+    </section>
+       <br>
+    <section class="Contact" id="contact">
+      <h1 class="fw-bold" class="col-6">Contact Us</h1>
+      
+     <form class="col-4">
+      <input type="name" placeholder="Your Name">
+      <input type="email" placeholder="your.email@gmail.com">
+      <textarea placeholder="Message"></textarea>
+      <button type="submit">submit</button>
+     </form> 
+     <br>
+     <!-- Couldn’t separate items in the footer because the media icons were designed as buttons linking to other pages, so they needed different styling; site inspired by... -->
+
+     <footer class="footer">
+      <p>
+  <i class="fa-brands fa-instagram"></i> Instagram
+</p>
+<p>
+  <i class="fa-brands fa-facebook-f"></i> Facebook
+</p>
+<p>
+  <i class="fa-brands fa-tiktok"></i> Tiktok
+</p>
+     </footer>
+     </footer>
+  <footer class="end">
+      <p>© 2025 Racelia Bags Website. Designed by Khadidja.</p>
+    </footer>
+
+
+</body>
+</html>

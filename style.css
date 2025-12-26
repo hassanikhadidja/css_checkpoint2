@@ -1,0 +1,365 @@
+h6{
+    margin-top: auto !important;
+    
+    justify-self: center;
+    margin-top: 20px;
+    color: rgb(1, 0, 0) !important;
+    font-weight: bold !important;
+}
+.welcome {
+ 
+   
+    background-color: rgb(241, 163, 163);
+}
+h3{
+    font-size: 18px !important;
+    margin: 5px !important;
+}
+h3:hover{
+    color: rgb(156, 30, 30) !important;
+    cursor: pointer;
+}
+*{
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none !important;
+}
+/* Hide checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/* Menu icon */
+.menu-icon {
+  position: fixed !important;
+  top: 25px;
+  right: 20px;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(128, 128, 128, 0.5);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+  z-index: 1000;
+}
+
+/* Side menu */
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100%;
+  background: rgb(239, 154, 154);
+  color: rgb(0, 0, 0);
+  transition: right 0.3s ease;
+  z-index: 1002;
+  padding: 20px;
+}
+
+/* Show menu when checked */
+#menu-toggle:checked ~ .side-menu {
+  right: 0;
+}
+
+#menu-toggle:checked ~ .overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Close button */
+.close-btn {
+  display: block;
+  font-size: 22px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+/* Menu links */
+.side-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.side-menu ul li {
+  margin: 20px 0;
+}
+
+.side-menu ul li a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  font-size: 18px;
+}
+.side-menu ul li a:hover{
+    color: rgba(128, 128, 128, 0.5);
+}
+
+.side-menu ul li a:hover {
+  text-decoration: underline;
+}
+
+body{
+    background-color: #ffe4e1 !important; 
+    
+}
+.side-menu .navbar{
+    margin: 0px;
+}
+.line {
+    margin: 0px;
+    color: inherit;
+    border: 0;
+    border-top: var(--bs-border-width) solid;
+    opacity: .25;
+}
+.header {
+  display: flex;
+  align-items: center;
+  
+  padding: 15px 40px;
+  background: rgb(241, 163, 163);
+  
+  
+  display: flex;
+  align-items: center;
+  gap: 30px !important; /* space between logo and navbar */
+
+}
+
+/* LOGO */
+.logo img {
+  height: 30px;
+}
+
+/* CENTER MENU */
+.menu {
+  display: flex;
+  justify-items: left;
+  gap: 25px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #1d0e0e;
+  font-size: 14px;
+  letter-spacing: 1px;
+  font-weight: 500;
+  font-weight: bold !important;
+}
+
+.menu a:hover {
+  color: black;
+  border-bottom: 2px solid black;
+  padding-bottom: 4px;
+}
+
+/* RIGHT ICONS */
+.icons a {
+  margin-left: 18px;
+  font-size: 16px;
+  color: #110a0a;
+  
+}
+.first-icon{
+    margin-left: 200px !important;
+}
+@media screen and (min-width: 600px){
+.welcome h6{
+  font-size: 15px;
+}
+.card{
+  width: 110% !important;
+}
+.card-body {
+    height: 390px;
+    flex: 1 1 auto;
+    padding: var(--bs-card-spacer-y) var(--bs-card-spacer-x);
+    color: var(--bs-card-color);
+}
+.col-md-3 {
+        flex: 0 0 auto;
+        width: 30%;
+    }
+
+}
+.icons a:hover {
+  color: rgb(155, 25, 45);
+}
+@media (max-width: 768px) {
+  .menu {
+    display: none; /* like H&M */
+  }
+}
+.hero-video {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+}
+.btn{
+    margin: 5px;
+    display: flex;
+    justify-items: center !important;
+}
+
+.pic {
+  position: relative;
+  width: 100vw;
+  height: 500px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Images */
+.pic-img {
+  background-size: cover;
+  background-position: center;
+}
+
+.img1 {
+  background-image: url("./pic1.jpg");
+}
+
+.img2 {
+  background-image: url("./pic2.jpg");
+}
+
+/* Center Button */
+.pic-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  padding: 15px 35px;
+  font-size: 16px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.pic-btn:hover {
+  background: #e91e63;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  width: 50px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: black;
+  border-radius: 50%;
+  padding: 15px;
+}
+.products h2{
+    margin: 10px;
+    font-size: 22px !important;
+}
+.card h5{
+    font-weight: bold;
+}
+.card{
+    height: 90% !important;
+    width: 100% !important;
+}
+.card img{
+    height: 50% !important;
+    width: 100% !important;
+}
+.carasol {
+    height: 100%;
+    width: 100%;
+}
+.row{
+  justify-content: center;
+}
+.col-6{
+    
+    font-size: 20px !important;
+}
+.fw-bold{
+    font-size: larger;
+    font-size: 30px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    margin-top: 20px;
+    gap: 5px;
+    border-radius: 50px;
+    
+}
+.Contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+    border: none;
+    border-radius: 12px;
+}
+.Contact input{
+    border-radius: 30px;
+}
+
+.Contact button{
+    border-radius: 30px;
+}
+.Contact button:hover{
+    background-color: #ea6399 !important;
+    border-radius: 30px;
+}
+.footer p:hover{
+  cursor: pointer;
+  color: #84124d;
+}
+.footer {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    background-color: rgb(241, 163, 163);
+    margin-top: 20px;
+}
+.footer, .end{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(241, 163, 163);
+  height: 100%;
+  width: 100%;
+}
+.row {
+  margin-left: 0;
+  margin-right: 0;
+}
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: rgb(255, 224, 224);
+}
+html, body {
+  overflow-x: hidden;
+  overflow-y: visible;
+}
+
+
